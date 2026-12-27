@@ -1,0 +1,46 @@
+package com.saho.gmm.vn.sc.service.impl;
+
+import com.saho.gmm.vn.sc.service.SeasonalFactorService;
+import com.saho.gmm.vn.sc.repository.entity.SeasonalFactor;
+import com.saho.gmm.vn.sc.repository.SeasonalFactorRepository;
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.List;
+import java.util.Optional;
+
+@Service
+@RequiredArgsConstructor
+@Transactional
+public class SeasonalFactorServiceImpl implements SeasonalFactorService {
+
+    private final SeasonalFactorRepository seasonalFactorRepository;
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<SeasonalFactor> findAll() {
+        return seasonalFactorRepository.findAll();
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public Optional<SeasonalFactor> findById(String id) {
+        return seasonalFactorRepository.findById(id);
+    }
+
+    @Override
+    public SeasonalFactor create(SeasonalFactor entity) {
+        return seasonalFactorRepository.save(entity);
+    }
+
+    @Override
+    public SeasonalFactor update(String id, SeasonalFactor entity) {
+        return seasonalFactorRepository.save(entity);
+    }
+
+    @Override
+    public void deleteById(String id) {
+        seasonalFactorRepository.deleteById(id);
+    }
+}

@@ -1,0 +1,46 @@
+package com.saho.gmm.vn.sc.service.impl;
+
+import com.saho.gmm.vn.sc.service.GoodsReceiptItemService;
+import com.saho.gmm.vn.sc.repository.entity.GoodsReceiptItem;
+import com.saho.gmm.vn.sc.repository.GoodsReceiptItemRepository;
+import lombok.RequiredArgsConstructor;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.List;
+import java.util.Optional;
+
+@Service
+@RequiredArgsConstructor
+@Transactional
+public class GoodsReceiptItemServiceImpl implements GoodsReceiptItemService {
+
+    private final GoodsReceiptItemRepository goodsReceiptItemRepository;
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<GoodsReceiptItem> findAll() {
+        return goodsReceiptItemRepository.findAll();
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public Optional<GoodsReceiptItem> findById(String id) {
+        return goodsReceiptItemRepository.findById(id);
+    }
+
+    @Override
+    public GoodsReceiptItem create(GoodsReceiptItem entity) {
+        return goodsReceiptItemRepository.save(entity);
+    }
+
+    @Override
+    public GoodsReceiptItem update(String id, GoodsReceiptItem entity) {
+        return goodsReceiptItemRepository.save(entity);
+    }
+
+    @Override
+    public void deleteById(String id) {
+        goodsReceiptItemRepository.deleteById(id);
+    }
+}
