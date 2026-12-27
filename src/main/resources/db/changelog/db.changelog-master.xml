@@ -1,0 +1,48 @@
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+    <changeSet id="sc1-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0001-sc1-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc2-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0002-sc2-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc3-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0003-sc3-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc4-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0004-sc4-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc5-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0005-sc5-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc6-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0006-sc6-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc7-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0007-sc7-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc8-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0008-sc8-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc9-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0009-sc9-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc10-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0010-sc10-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+    <changeSet id="sc11-tables" author="hoannv">
+        <sqlFile path="postgresql/20261227-0011-sc11-tables.sql" relativeToChangelogFile="true" dbms="postgresql"/>
+    </changeSet>
+
+</databaseChangeLog>

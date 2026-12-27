@@ -2,7 +2,8 @@ spring:
   application:
     name: sh-gmm-sc
   liquibase:
-    enabled: false
+    enabled: true
+    change-log: classpath:/db/changelog/db.changelog-master.xml
   datasource:
     hikari:
       auto-commit: true
