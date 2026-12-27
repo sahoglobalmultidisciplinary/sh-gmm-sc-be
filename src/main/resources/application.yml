@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: sh-gmm-sc
+  liquibase:
+    enabled: false
+  datasource:
+    hikari:
+      auto-commit: true
+      connection-timeout: ${HIKARI_CONNECTION_TIMEOUT:30000}
+      minimum-idle: 5
+      maximum-pool-size: ${HIKARI_MAXIMUM_POOL_SIZE:10}
+      pool-name: AppDsPool
+    url: ${POSTGRESQL_DB_URL:jdbc:postgresql://localhost:5432/sh_gmm_sc}
+    username: ${POSTGRESQL_DB_USERNAME:shgmm}
+    password: ${POSTGRESQL_DB_PASSWORD:shgmm}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate.dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: ${SERVER_PORT:8091}
+  shutdown: graceful
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+  show-actuator: false
+
+logging:
+  level:
+    ROOT: ${LOG_LEVEL:INFO}
